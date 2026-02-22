@@ -1,0 +1,171 @@
+# generated: 2026-02-21
+# project: WorkLifeBalance
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog -> in-progress: Automatically when first story is created (via create-story)
+#   - in-progress -> done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - SM typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+
+generated: 2026-02-21
+project: WorkLifeBalance
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  # Epic 1: Project Foundation & Infrastructure
+  epic-1: in-progress
+  1-1-xcode-project-configuration: done
+  1-2-firebase-project-provisioning: done
+  1-3-mvvm-architecture-scaffolding: done
+  1-4-firestore-security-rules-baseline: done
+  1-5-cloud-functions-initialization: review
+  1-6-environment-separation: done
+  1-7-crashlytics-integration: ready-for-dev
+  epic-1-retrospective: optional
+
+  # Epic 2: Authentication & Session Management
+  epic-2: in-progress
+  2-1-google-account-sign-in: ready-for-dev
+  2-2-custom-claims-role-assignment: ready-for-dev
+  2-3-auth-state-persistence: ready-for-dev
+  2-4-sign-out-flow: ready-for-dev
+  2-5-firestore-security-rules-claims: ready-for-dev
+  2-6-cloud-functions-auth-verification: ready-for-dev
+  2-7-unauthorized-access-rejection: ready-for-dev
+  epic-2-retrospective: optional
+
+  # Epic 3: Constraint Engine
+  epic-3: in-progress
+  3-1-client-side-constraint-engine: ready-for-dev
+  3-2-server-side-constraint-validation: ready-for-dev
+  3-3-business-day-calculator: ready-for-dev
+  3-4-cooldown-calculation: ready-for-dev
+  3-5-pair-group-conflict-detection: ready-for-dev
+  3-6-event-yellow-zone-generation: ready-for-dev
+  3-7-sick-day-pool-tracking: ready-for-dev
+  3-8-special-leave-auto-approval: ready-for-dev
+  3-9-advisory-warnings-no-blocking: ready-for-dev
+  3-10-client-server-consistency: ready-for-dev
+  3-11-constraint-engine-unit-tests: ready-for-dev
+  epic-3-retrospective: optional
+
+  # Epic 4: Employee Dashboard
+  epic-4: in-progress
+  4-1-dashboard-post-sign-in: ready-for-dev
+  4-2-eligibility-status-display: ready-for-dev
+  4-3-sick-day-balance-indicator: ready-for-dev
+  4-4-cooldown-timer-display: ready-for-dev
+  4-5-request-history-list: ready-for-dev
+  4-6-real-time-status-updates: ready-for-dev
+  4-7-adaptive-layout-iphone-ipad: ready-for-dev
+  epic-4-retrospective: optional
+
+  # Epic 5: Leave Request Submission
+  epic-5: backlog
+  5-1-date-picker-constraint-warnings: backlog
+  5-2-constraint-summary-live-updates: backlog
+  5-3-leave-type-selection-submission: backlog
+  5-4-special-leave-date-prefill: backlog
+  5-5-special-leave-extension-unpaid: backlog
+  5-6-business-day-count-exclusions: backlog
+  5-7-submission-with-yellow-warnings: backlog
+  5-8-sick-day-auto-approval: backlog
+  5-9-sick-day-beyond-pool-unpaid: backlog
+  5-10-cancel-pending-approved-requests: backlog
+  5-11-resubmit-sent-back-requests: backlog
+  5-12-server-side-constraint-validation: backlog
+  epic-5-retrospective: optional
+
+  # Epic 6: Calendar & Team Visibility
+  epic-6: backlog
+  6-1-monthly-calendar-rendering: backlog
+  6-2-approved-pending-leave-display: backlog
+  6-3-pair-group-visual-distinction: backlog
+  6-4-event-yellow-zone-rendering: backlog
+  6-5-us-federal-holidays-marking: backlog
+  6-6-eoy-break-visual-indication: backlog
+  6-7-employee-targeted-event-zones: backlog
+  6-8-admin-full-visibility: backlog
+  6-9-calendar-navigation: backlog
+  6-10-adaptive-layout-compact-expanded: backlog
+  epic-6-retrospective: optional
+
+  # Epic 7: Approval Workflow
+  epic-7: backlog
+  7-1-admin-pending-request-queue: backlog
+  7-2-queue-constraint-status-display: backlog
+  7-3-admin-approve-request: backlog
+  7-4-admin-send-back-request: backlog
+  7-5-admin-submit-on-behalf: backlog
+  7-6-admin-personal-request-super-admin-queue: backlog
+  7-7-super-admin-cross-approval: backlog
+  7-8-real-time-queue-updates: backlog
+  7-9-submission-timestamp-display: backlog
+  epic-7-retrospective: optional
+
+  # Epic 8: Request Editing & Modification
+  epic-8: backlog
+  8-1-admin-edit-assigned-requests: backlog
+  8-2-super-admin-edit-any-request: backlog
+  8-3-super-admin-edit-approved-requests: backlog
+  8-4-leave-type-change: backlog
+  8-5-date-modification-constraint-reeval: backlog
+  8-6-paid-unpaid-toggle: backlog
+  8-7-edit-approve-send-back-flow: backlog
+  8-8-employee-change-notification: backlog
+  8-9-audit-trail-modifications: backlog
+  epic-8-retrospective: optional
+
+  # Epic 9: System Configuration (Super Admin)
+  epic-9: backlog
+  9-1-federal-holidays-preloaded: backlog
+  9-2-custom-holiday-management: backlog
+  9-3-eoy-break-configuration: backlog
+  9-4-event-creation: backlog
+  9-5-event-yellow-zone-auto-generation: backlog
+  9-6-pair-group-management: backlog
+  9-7-admin-team-assignment: backlog
+  9-8-user-account-creation: backlog
+  9-9-special-leave-duration-configuration: backlog
+  9-10-super-admin-minimum-enforcement: backlog
+  9-11-immediate-configuration-effect: backlog
+  epic-9-retrospective: optional
+
+  # Epic 10: Notifications
+  epic-10: backlog
+  10-1-approval-notification: backlog
+  10-2-send-back-notification: backlog
+  10-3-modification-notification: backlog
+  10-4-withdrawal-notification: backlog
+  10-5-in-app-notification-persistence: backlog
+  10-6-real-time-notification-updates: backlog
+  10-7-notification-badge-dashboard: backlog
+  epic-10-retrospective: optional

@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "dev": "worklifebalance-dev",
+    "staging": "worklifebalance-staging",
+    "default": "worklifebalance-a222f"
+  }
+}

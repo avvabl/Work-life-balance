@@ -1,0 +1,21 @@
+rules_version = '2';
+
+// WorkLifeBalance Firestore Security Rules
+//
+// BASELINE: Deny all access by default.
+// All client writes go through Cloud Functions, so these rules
+// serve as a safety net. RBAC-based read rules will be added in Epic 2.
+//
+// IMPORTANT: Do not add permissive rules without corresponding
+// story acceptance criteria and code review.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Default: deny all reads and writes for all documents.
+    // This catches any collection not explicitly matched below.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

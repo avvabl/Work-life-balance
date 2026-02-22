@@ -1,0 +1,952 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		088DA5DBC6A7D63A25AD2EDB /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = BC8EF20639844B90ACE99BFC /* FirebaseFirestore */; };
+		1881EC4CC2ADA6EC931131BD /* AuthServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = E283D449F6A988F4EED88157 /* AuthServiceProtocol.swift */; };
+		2050E48B9354E69A74435CDA /* ServiceContainerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F79718366A7F00A391E1D52C /* ServiceContainerTests.swift */; };
+		2D93587F01F013E17A47C272 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99DACF0295B6059FA5C92784 /* AppDelegate.swift */; };
+		3544FC0984B476A9B0145464 /* MockFirestoreRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0848D02AB5EC8E714FE1045 /* MockFirestoreRepository.swift */; };
+		407940B65BD280EB9884808C /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = ED18300F67052C7ED0B0AF1D /* FirebaseCrashlytics */; };
+		416888AEBCA3475FDC3A81FC /* WorkLifeBalanceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28E33F730754A1465ECA7753 /* WorkLifeBalanceApp.swift */; };
+		43F5C6FFD2ACA2C812B707D0 /* DashboardViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 321F85F2C958113C7B92C972 /* DashboardViewModelTests.swift */; };
+		56043C892E98AB5C0A016729 /* LeaveRequestServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0A648BE856AEB21722A5ECD /* LeaveRequestServiceProtocol.swift */; };
+		5956348CC4067F4A11E37E3D /* StubLeaveRequestService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58AB6D4FD7511696BB3D61A7 /* StubLeaveRequestService.swift */; };
+		5A001911FB1FF381E85D2A7F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF92220E19088449127877AF /* Assets.xcassets */; };
+		5A599F9B1D2CB5A2013999D2 /* FirebaseEnvironmentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26353FDCB96BE157D8A1B1B1 /* FirebaseEnvironmentTests.swift */; };
+		6DE4C81F4C1742F3296E547A /* FirestoreRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD37DE474A83FD196A9FC8EE /* FirestoreRepositoryProtocol.swift */; };
+		70E933AEEC7D5F2235BC792A /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64A0ED420F25DD36766716BA /* DashboardViewModel.swift */; };
+		713EB1FE16B0B1EA4D3AF268 /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A70745D93D485EA45F98A8E0 /* Date+Extensions.swift */; };
+		75802C9A801B869C1F3E3AC8 /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = C6DE0B0A6B905A508EEEF835 /* FirebaseFunctions */; };
+		7A0011E5E37AC8A7E195D50B /* WorkLifeBalanceUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF319C57C4E5D2B9FD57728B /* WorkLifeBalanceUITests.swift */; };
+		8E84C6A2DBC5A9A54AF564AE /* ConstraintServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A05498B62E3ED537F9D52EA /* ConstraintServiceProtocol.swift */; };
+		916DCF218D936651A0393B73 /* ModelCodableTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24FBAE70141161D9766C8911 /* ModelCodableTests.swift */; };
+		91A259AE0741343B75661884 /* ServiceContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E84B6E0D734763662E492E /* ServiceContainer.swift */; };
+		940A8D48F797DCE80C74B779 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FF6198C0CBC1E2089EEB17A /* ContentView.swift */; };
+		9A461576C3B8B630AF50ADC2 /* WorkLifeBalanceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C0D04A859EFDA57630B5C0 /* WorkLifeBalanceTests.swift */; };
+		9B8CEB880848EE74E181E05D /* StubConstraintService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 750F7979C3DC2F6B2C748BD4 /* StubConstraintService.swift */; };
+		A402215EDB97DDDD85CDB670 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9B24B937C91AB2BBC2A249E /* User.swift */; };
+		AA0DF4CD320CB5A537128DAF /* ConstraintEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EC8875D4EBC5A92A23E0061 /* ConstraintEngine.swift */; };
+		B98544E18EAD7694E02585D5 /* LeaveRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42A4518FD1E187058A7BEF87 /* LeaveRequest.swift */; };
+		B9FCAB84FC49443F3758F0CF /* MockConstraintService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 278B42F36C31878E560847DC /* MockConstraintService.swift */; };
+		C16C3923CA4BBC42AD32F1E0 /* MockLeaveRequestService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6A116E01B048D65975B6A8B /* MockLeaveRequestService.swift */; };
+		E0B27D2FABF58DD50D953EB3 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = EEF66D40FB4B1C6BD0240810 /* FirebaseAuth */; };
+		E58EB9522D06ACFC8A6B2D18 /* MockAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2B814133ABF5A07D7645BAD /* MockAuthService.swift */; };
+		E8A77CE96EAAB9E7329A8D47 /* StubAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35EA2027FA7FE95B0B63DE64 /* StubAuthService.swift */; };
+		FC19F5B27F14718B5F060919 /* FirestoreRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0F2B01B56BB5B16E43E974E /* FirestoreRepository.swift */; };
+		FDF560B4B2C04C24FC3F427F /* ConstraintValidationResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = D049896DED1988F9C47220E8 /* ConstraintValidationResult.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B6AB3DA50626CD1DD3C96D0E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 48755F5E8606953ED09C4BE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4CD9F8934EE0232ADC11B66C;
+			remoteInfo = WorkLifeBalance;
+		};
+		BBCEF5AB3FA608CC4763A3F4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 48755F5E8606953ED09C4BE0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4CD9F8934EE0232ADC11B66C;
+			remoteInfo = WorkLifeBalance;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		09E84B6E0D734763662E492E /* ServiceContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceContainer.swift; sourceTree = "<group>"; };
+		1A05498B62E3ED537F9D52EA /* ConstraintServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintServiceProtocol.swift; sourceTree = "<group>"; };
+		24FBAE70141161D9766C8911 /* ModelCodableTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelCodableTests.swift; sourceTree = "<group>"; };
+		26353FDCB96BE157D8A1B1B1 /* FirebaseEnvironmentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseEnvironmentTests.swift; sourceTree = "<group>"; };
+		278B42F36C31878E560847DC /* MockConstraintService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockConstraintService.swift; sourceTree = "<group>"; };
+		28E33F730754A1465ECA7753 /* WorkLifeBalanceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkLifeBalanceApp.swift; sourceTree = "<group>"; };
+		2FBF9DF6A31FA04E252E48C5 /* WorkLifeBalanceUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = WorkLifeBalanceUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		321F85F2C958113C7B92C972 /* DashboardViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModelTests.swift; sourceTree = "<group>"; };
+		35EA2027FA7FE95B0B63DE64 /* StubAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StubAuthService.swift; sourceTree = "<group>"; };
+		42A4518FD1E187058A7BEF87 /* LeaveRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaveRequest.swift; sourceTree = "<group>"; };
+		58AB6D4FD7511696BB3D61A7 /* StubLeaveRequestService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StubLeaveRequestService.swift; sourceTree = "<group>"; };
+		64A0ED420F25DD36766716BA /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		6EC8875D4EBC5A92A23E0061 /* ConstraintEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintEngine.swift; sourceTree = "<group>"; };
+		750F7979C3DC2F6B2C748BD4 /* StubConstraintService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StubConstraintService.swift; sourceTree = "<group>"; };
+		76C0D04A859EFDA57630B5C0 /* WorkLifeBalanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkLifeBalanceTests.swift; sourceTree = "<group>"; };
+		99DACF0295B6059FA5C92784 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		9FF6198C0CBC1E2089EEB17A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A0A648BE856AEB21722A5ECD /* LeaveRequestServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaveRequestServiceProtocol.swift; sourceTree = "<group>"; };
+		A70745D93D485EA45F98A8E0 /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
+		A9B24B937C91AB2BBC2A249E /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		AF92220E19088449127877AF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CD37DE474A83FD196A9FC8EE /* FirestoreRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreRepositoryProtocol.swift; sourceTree = "<group>"; };
+		D049896DED1988F9C47220E8 /* ConstraintValidationResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintValidationResult.swift; sourceTree = "<group>"; };
+		D0848D02AB5EC8E714FE1045 /* MockFirestoreRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockFirestoreRepository.swift; sourceTree = "<group>"; };
+		D2B814133ABF5A07D7645BAD /* MockAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAuthService.swift; sourceTree = "<group>"; };
+		DF319C57C4E5D2B9FD57728B /* WorkLifeBalanceUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkLifeBalanceUITests.swift; sourceTree = "<group>"; };
+		E283D449F6A988F4EED88157 /* AuthServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthServiceProtocol.swift; sourceTree = "<group>"; };
+		E3CDD57EBFE95CE09805A856 /* WorkLifeBalanceTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = WorkLifeBalanceTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6A116E01B048D65975B6A8B /* MockLeaveRequestService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockLeaveRequestService.swift; sourceTree = "<group>"; };
+		F0F2B01B56BB5B16E43E974E /* FirestoreRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreRepository.swift; sourceTree = "<group>"; };
+		F454377A2472D93F6C53B85A /* WorkLifeBalance.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = WorkLifeBalance.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F79718366A7F00A391E1D52C /* ServiceContainerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceContainerTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DF3519A1D9BE00503F1CD421 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0B27D2FABF58DD50D953EB3 /* FirebaseAuth in Frameworks */,
+				088DA5DBC6A7D63A25AD2EDB /* FirebaseFirestore in Frameworks */,
+				75802C9A801B869C1F3E3AC8 /* FirebaseFunctions in Frameworks */,
+				407940B65BD280EB9884808C /* FirebaseCrashlytics in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		381BB0AD71F7349166B5643A /* WorkLifeBalance */ = {
+			isa = PBXGroup;
+			children = (
+				ABCAF4B2893BB657A5144FDB /* App */,
+				D24EB9BF17302630BE963914 /* ConstraintEngine */,
+				4DE03E34E96844EBEFFB2889 /* Extensions */,
+				947C40C282A08BC42BF7D4CE /* Models */,
+				99CAFC436673F65AED54B670 /* Repositories */,
+				7BF6191BE865B323DE2F223F /* Resources */,
+				416AE0691BAA27A866C78E4B /* Services */,
+				7183744A3258563D66F6F076 /* ViewModels */,
+				C04EB77C61C7C4558A2527CB /* Views */,
+			);
+			path = WorkLifeBalance;
+			sourceTree = "<group>";
+		};
+		416AE0691BAA27A866C78E4B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				53D613E1F02C918A83DD6AE2 /* Stubs */,
+				E283D449F6A988F4EED88157 /* AuthServiceProtocol.swift */,
+				1A05498B62E3ED537F9D52EA /* ConstraintServiceProtocol.swift */,
+				A0A648BE856AEB21722A5ECD /* LeaveRequestServiceProtocol.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		46E3414032C69A291054DE1A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F454377A2472D93F6C53B85A /* WorkLifeBalance.app */,
+				E3CDD57EBFE95CE09805A856 /* WorkLifeBalanceTests.xctest */,
+				2FBF9DF6A31FA04E252E48C5 /* WorkLifeBalanceUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4DE03E34E96844EBEFFB2889 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				A70745D93D485EA45F98A8E0 /* Date+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		539E38AB6E2899D3A642A795 /* WorkLifeBalanceTests */ = {
+			isa = PBXGroup;
+			children = (
+				E8A8211BDD19AB63D85DB367 /* Architecture */,
+				5826E04E67F2B9D4C3C87F83 /* Environment */,
+				54AAF6405DC7D3F602A35437 /* Mocks */,
+				76C0D04A859EFDA57630B5C0 /* WorkLifeBalanceTests.swift */,
+			);
+			path = WorkLifeBalanceTests;
+			sourceTree = "<group>";
+		};
+		53D613E1F02C918A83DD6AE2 /* Stubs */ = {
+			isa = PBXGroup;
+			children = (
+				35EA2027FA7FE95B0B63DE64 /* StubAuthService.swift */,
+				750F7979C3DC2F6B2C748BD4 /* StubConstraintService.swift */,
+				58AB6D4FD7511696BB3D61A7 /* StubLeaveRequestService.swift */,
+			);
+			path = Stubs;
+			sourceTree = "<group>";
+		};
+		54AAF6405DC7D3F602A35437 /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				D2B814133ABF5A07D7645BAD /* MockAuthService.swift */,
+				278B42F36C31878E560847DC /* MockConstraintService.swift */,
+				D0848D02AB5EC8E714FE1045 /* MockFirestoreRepository.swift */,
+				E6A116E01B048D65975B6A8B /* MockLeaveRequestService.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
+		5826E04E67F2B9D4C3C87F83 /* Environment */ = {
+			isa = PBXGroup;
+			children = (
+				26353FDCB96BE157D8A1B1B1 /* FirebaseEnvironmentTests.swift */,
+			);
+			path = Environment;
+			sourceTree = "<group>";
+		};
+		588F152FC740307991BF134F /* WorkLifeBalanceUITests */ = {
+			isa = PBXGroup;
+			children = (
+				DF319C57C4E5D2B9FD57728B /* WorkLifeBalanceUITests.swift */,
+			);
+			path = WorkLifeBalanceUITests;
+			sourceTree = "<group>";
+		};
+		7183744A3258563D66F6F076 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				64A0ED420F25DD36766716BA /* DashboardViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7BF6191BE865B323DE2F223F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AF92220E19088449127877AF /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		947C40C282A08BC42BF7D4CE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D049896DED1988F9C47220E8 /* ConstraintValidationResult.swift */,
+				42A4518FD1E187058A7BEF87 /* LeaveRequest.swift */,
+				A9B24B937C91AB2BBC2A249E /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		94B391883CFF6D67BDACA6AF = {
+			isa = PBXGroup;
+			children = (
+				381BB0AD71F7349166B5643A /* WorkLifeBalance */,
+				539E38AB6E2899D3A642A795 /* WorkLifeBalanceTests */,
+				588F152FC740307991BF134F /* WorkLifeBalanceUITests */,
+				46E3414032C69A291054DE1A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		99CAFC436673F65AED54B670 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				F0F2B01B56BB5B16E43E974E /* FirestoreRepository.swift */,
+				CD37DE474A83FD196A9FC8EE /* FirestoreRepositoryProtocol.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		ABCAF4B2893BB657A5144FDB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				99DACF0295B6059FA5C92784 /* AppDelegate.swift */,
+				09E84B6E0D734763662E492E /* ServiceContainer.swift */,
+				28E33F730754A1465ECA7753 /* WorkLifeBalanceApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C04EB77C61C7C4558A2527CB /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9FF6198C0CBC1E2089EEB17A /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D24EB9BF17302630BE963914 /* ConstraintEngine */ = {
+			isa = PBXGroup;
+			children = (
+				6EC8875D4EBC5A92A23E0061 /* ConstraintEngine.swift */,
+			);
+			path = ConstraintEngine;
+			sourceTree = "<group>";
+		};
+		E8A8211BDD19AB63D85DB367 /* Architecture */ = {
+			isa = PBXGroup;
+			children = (
+				321F85F2C958113C7B92C972 /* DashboardViewModelTests.swift */,
+				24FBAE70141161D9766C8911 /* ModelCodableTests.swift */,
+				F79718366A7F00A391E1D52C /* ServiceContainerTests.swift */,
+			);
+			path = Architecture;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0EB62ED6C8BB701AC7893E2B /* WorkLifeBalanceUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 78175F5EB226E7003793986A /* Build configuration list for PBXNativeTarget "WorkLifeBalanceUITests" */;
+			buildPhases = (
+				9F5BDF1C6D6196489A154B57 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				524A6A9FCAD22B94AFF06B06 /* PBXTargetDependency */,
+			);
+			name = WorkLifeBalanceUITests;
+			packageProductDependencies = (
+			);
+			productName = WorkLifeBalanceUITests;
+			productReference = 2FBF9DF6A31FA04E252E48C5 /* WorkLifeBalanceUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		4CD9F8934EE0232ADC11B66C /* WorkLifeBalance */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 897040BA95A75389518020E7 /* Build configuration list for PBXNativeTarget "WorkLifeBalance" */;
+			buildPhases = (
+				2272B94070BA0EA451CFF067 /* Copy Firebase Config Plist */,
+				304C94FA43F2AB3F63547D53 /* Sources */,
+				45BFF6198C730993E1B04233 /* Resources */,
+				DF3519A1D9BE00503F1CD421 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WorkLifeBalance;
+			packageProductDependencies = (
+				EEF66D40FB4B1C6BD0240810 /* FirebaseAuth */,
+				BC8EF20639844B90ACE99BFC /* FirebaseFirestore */,
+				C6DE0B0A6B905A508EEEF835 /* FirebaseFunctions */,
+				ED18300F67052C7ED0B0AF1D /* FirebaseCrashlytics */,
+			);
+			productName = WorkLifeBalance;
+			productReference = F454377A2472D93F6C53B85A /* WorkLifeBalance.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8AC40EED1759A8FC8C1290D9 /* WorkLifeBalanceTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AEBE09407572B47439507FF6 /* Build configuration list for PBXNativeTarget "WorkLifeBalanceTests" */;
+			buildPhases = (
+				CC65D34C177C55524C4E225F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2009A61C6769907E35EA3E57 /* PBXTargetDependency */,
+			);
+			name = WorkLifeBalanceTests;
+			packageProductDependencies = (
+			);
+			productName = WorkLifeBalanceTests;
+			productReference = E3CDD57EBFE95CE09805A856 /* WorkLifeBalanceTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		48755F5E8606953ED09C4BE0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0EB62ED6C8BB701AC7893E2B = {
+						TestTargetID = 4CD9F8934EE0232ADC11B66C;
+					};
+				};
+			};
+			buildConfigurationList = 6F30A3D54A4C5CD881643213 /* Build configuration list for PBXProject "WorkLifeBalance" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 94B391883CFF6D67BDACA6AF;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6BF19A1B19700C014BEA0295 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4CD9F8934EE0232ADC11B66C /* WorkLifeBalance */,
+				8AC40EED1759A8FC8C1290D9 /* WorkLifeBalanceTests */,
+				0EB62ED6C8BB701AC7893E2B /* WorkLifeBalanceUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		45BFF6198C730993E1B04233 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A001911FB1FF381E85D2A7F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2272B94070BA0EA451CFF067 /* Copy Firebase Config Plist */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(PROJECT_DIR)/WorkLifeBalance/Resources/Firebase/$(FIREBASE_PLIST_NAME).plist",
+			);
+			name = "Copy Firebase Config Plist";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/$(PRODUCT_NAME).app/GoogleService-Info.plist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [ -z \"${FIREBASE_PLIST_NAME}\" ]; then\n  echo \"error: FIREBASE_PLIST_NAME build setting is empty or unset. Set it per build configuration in project.yml.\"\n  exit 1\nfi\nPLIST_SOURCE=\"${PROJECT_DIR}/WorkLifeBalance/Resources/Firebase/${FIREBASE_PLIST_NAME}.plist\"\nPLIST_DEST=\"${BUILT_PRODUCTS_DIR}/${PRODUCT_NAME}.app/GoogleService-Info.plist\"\nif [ ! -f \"$PLIST_SOURCE\" ]; then\n  echo \"error: Missing Firebase plist at: ${PLIST_SOURCE}\"\n  exit 1\nfi\ncp \"$PLIST_SOURCE\" \"$PLIST_DEST\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		304C94FA43F2AB3F63547D53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D93587F01F013E17A47C272 /* AppDelegate.swift in Sources */,
+				1881EC4CC2ADA6EC931131BD /* AuthServiceProtocol.swift in Sources */,
+				AA0DF4CD320CB5A537128DAF /* ConstraintEngine.swift in Sources */,
+				8E84C6A2DBC5A9A54AF564AE /* ConstraintServiceProtocol.swift in Sources */,
+				FDF560B4B2C04C24FC3F427F /* ConstraintValidationResult.swift in Sources */,
+				940A8D48F797DCE80C74B779 /* ContentView.swift in Sources */,
+				70E933AEEC7D5F2235BC792A /* DashboardViewModel.swift in Sources */,
+				713EB1FE16B0B1EA4D3AF268 /* Date+Extensions.swift in Sources */,
+				FC19F5B27F14718B5F060919 /* FirestoreRepository.swift in Sources */,
+				6DE4C81F4C1742F3296E547A /* FirestoreRepositoryProtocol.swift in Sources */,
+				B98544E18EAD7694E02585D5 /* LeaveRequest.swift in Sources */,
+				56043C892E98AB5C0A016729 /* LeaveRequestServiceProtocol.swift in Sources */,
+				91A259AE0741343B75661884 /* ServiceContainer.swift in Sources */,
+				E8A77CE96EAAB9E7329A8D47 /* StubAuthService.swift in Sources */,
+				9B8CEB880848EE74E181E05D /* StubConstraintService.swift in Sources */,
+				5956348CC4067F4A11E37E3D /* StubLeaveRequestService.swift in Sources */,
+				A402215EDB97DDDD85CDB670 /* User.swift in Sources */,
+				416888AEBCA3475FDC3A81FC /* WorkLifeBalanceApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F5BDF1C6D6196489A154B57 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A0011E5E37AC8A7E195D50B /* WorkLifeBalanceUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC65D34C177C55524C4E225F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				43F5C6FFD2ACA2C812B707D0 /* DashboardViewModelTests.swift in Sources */,
+				5A599F9B1D2CB5A2013999D2 /* FirebaseEnvironmentTests.swift in Sources */,
+				E58EB9522D06ACFC8A6B2D18 /* MockAuthService.swift in Sources */,
+				B9FCAB84FC49443F3758F0CF /* MockConstraintService.swift in Sources */,
+				3544FC0984B476A9B0145464 /* MockFirestoreRepository.swift in Sources */,
+				C16C3923CA4BBC42AD32F1E0 /* MockLeaveRequestService.swift in Sources */,
+				916DCF218D936651A0393B73 /* ModelCodableTests.swift in Sources */,
+				2050E48B9354E69A74435CDA /* ServiceContainerTests.swift in Sources */,
+				9A461576C3B8B630AF50ADC2 /* WorkLifeBalanceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2009A61C6769907E35EA3E57 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4CD9F8934EE0232ADC11B66C /* WorkLifeBalance */;
+			targetProxy = B6AB3DA50626CD1DD3C96D0E /* PBXContainerItemProxy */;
+		};
+		524A6A9FCAD22B94AFF06B06 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4CD9F8934EE0232ADC11B66C /* WorkLifeBalance */;
+			targetProxy = BBCEF5AB3FA608CC4763A3F4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D5A6D6FA1B7DA28D7C0DBB4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		55AE56F7C0034F7310BB9D8B /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Staging;
+		};
+		5C952BB809F5582DCA598A9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.worklifebalance.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WorkLifeBalance;
+			};
+			name = Debug;
+		};
+		71D4720EE4A4D9A0158FD046 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				FIREBASE_PLIST_NAME = "GoogleService-Info-Staging";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsMultipleScenes = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.worklifebalance.app;
+				PRODUCT_NAME = WorkLifeBalance;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = STAGING;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Staging;
+		};
+		902693D65CA1E524AB89E590 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				FIREBASE_PLIST_NAME = "GoogleService-Info-Dev";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsMultipleScenes = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.worklifebalance.app;
+				PRODUCT_NAME = WorkLifeBalance;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		95D201C17A1D894F15140015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				FIREBASE_PLIST_NAME = "GoogleService-Info-Prod";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsMultipleScenes = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.worklifebalance.app;
+				PRODUCT_NAME = WorkLifeBalance;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A7B123C5BBAFFDD4A9DC7D48 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.worklifebalance.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WorkLifeBalance;
+			};
+			name = Staging;
+		};
+		B22CBB55E8DB2707243D215C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.worklifebalance.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WorkLifeBalance.app/WorkLifeBalance";
+			};
+			name = Release;
+		};
+		B5068CE51EED8CB323F69EC0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		D427FA6BDB46827F182F730E /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.worklifebalance.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WorkLifeBalance.app/WorkLifeBalance";
+			};
+			name = Staging;
+		};
+		DDC044D5F83963099F03D36B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.worklifebalance.tests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WorkLifeBalance.app/WorkLifeBalance";
+			};
+			name = Debug;
+		};
+		F4D50B9C0AF2B1FB4CC7A5AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.worklifebalance.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WorkLifeBalance;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6F30A3D54A4C5CD881643213 /* Build configuration list for PBXProject "WorkLifeBalance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B5068CE51EED8CB323F69EC0 /* Debug */,
+				0D5A6D6FA1B7DA28D7C0DBB4 /* Release */,
+				55AE56F7C0034F7310BB9D8B /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		78175F5EB226E7003793986A /* Build configuration list for PBXNativeTarget "WorkLifeBalanceUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5C952BB809F5582DCA598A9E /* Debug */,
+				F4D50B9C0AF2B1FB4CC7A5AC /* Release */,
+				A7B123C5BBAFFDD4A9DC7D48 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		897040BA95A75389518020E7 /* Build configuration list for PBXNativeTarget "WorkLifeBalance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				902693D65CA1E524AB89E590 /* Debug */,
+				95D201C17A1D894F15140015 /* Release */,
+				71D4720EE4A4D9A0158FD046 /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AEBE09407572B47439507FF6 /* Build configuration list for PBXNativeTarget "WorkLifeBalanceTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDC044D5F83963099F03D36B /* Debug */,
+				B22CBB55E8DB2707243D215C /* Release */,
+				D427FA6BDB46827F182F730E /* Staging */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6BF19A1B19700C014BEA0295 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BC8EF20639844B90ACE99BFC /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6BF19A1B19700C014BEA0295 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		C6DE0B0A6B905A508EEEF835 /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6BF19A1B19700C014BEA0295 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		ED18300F67052C7ED0B0AF1D /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6BF19A1B19700C014BEA0295 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		EEF66D40FB4B1C6BD0240810 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6BF19A1B19700C014BEA0295 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 48755F5E8606953ED09C4BE0 /* Project object */;
+}

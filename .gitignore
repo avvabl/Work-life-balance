@@ -1,0 +1,81 @@
+# ============================================================
+# iOS / Xcode
+# ============================================================
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+.build/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Swift Package Manager
+.swiftpm/
+
+# ============================================================
+# Firebase / Google
+# ============================================================
+GoogleService-Info.plist
+google-services.json
+*.keystore
+*.jks
+
+# ============================================================
+# Node.js / Firebase Functions
+# ============================================================
+node_modules/
+functions/lib/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================================
+# macOS
+# ============================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ============================================================
+# Environment / Secrets
+# ============================================================
+.env
+.env.*
+*.env
+secrets/
+*.pem
+*.p12
+*.cer
+*.p8
+
+# ============================================================
+# Editor / IDE
+# ============================================================
+.idea/
+*.swp
+*.swo
+*~
